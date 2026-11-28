@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Revision Tape | OpenMoat Studio</title>
+  <meta name="description" content="Privacy Policy for Revision Tape by OpenMoat Studio. 100% offline-first, zero analytics, zero tracking.">
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #ffffff;
+        --surface: #f6f8fa;
+        --border: #d0d7de;
+        --text: #1f2328;
+        --muted: #656d76;
+        --accent: #0969da;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .back {
+      display: inline-block;
+      margin-bottom: 20px;
+      font-size: 14px;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .back:hover { text-decoration: underline; }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 20px;
+    }
+    p, li {
+      color: var(--text);
+    }
+    ul {
+      padding-left: 22px;
+    }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../index.html">&larr; OpenMoat Studio</a>
+    <h1>Privacy Policy &mdash; Revision Tape</h1>
+    <div class="meta">
+      <strong>Effective Date:</strong> November 27, 2026 &nbsp;&middot;&nbsp;
+      <strong>Developer:</strong> OpenMoat Studio (OPENMOAT STUDIO)
+    </div>
+
+    <h2>1. Plain-English Summary</h2>
+    <p>
+      Revision Tape is designed to be <strong>private and offline-first</strong>. Your decks, flashcards,
+      images, audio recordings, and review history are stored <strong>exclusively on your device</strong> in
+      local storage. OpenMoat Studio does not operate any backend servers for Revision Tape, does not require
+      an account, and does not collect, sell, or share your personal data.
+    </p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <ul>
+      <li>Flashcards, folders, decks, review logs, and study statistics (local SQLite database).</li>
+      <li>Images and audio clips you attach or record (local app storage).</li>
+      <li>App preferences and optional cosmetic supporter state.</li>
+    </ul>
+    <p>
+      You can export your entire library as a local ZIP backup or delete it at any time by uninstalling the app
+      or clearing app storage.
+    </p>
+
+    <h2>3. Zero Analytics &amp; Zero Telemetry</h2>
+    <p>
+      Revision Tape contains <strong>zero analytics, advertising, or crash-reporting SDKs</strong>. If you
+      choose to use the optional &ldquo;Email diagnostics&rdquo; action in <em>Settings &rarr; Diagnostics</em>,
+      a redacted text summary is handed to your device&rsquo;s email app only after your explicit confirmation.
+    </p>
+
+    <h2>4. Permissions Used</h2>
+    <ul>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional, used only if you enable local daily study reminders.</li>
+      <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Optional, used only when you record local audio-recall flashcards. Audio never leaves your device.</li>
+      <li><strong>Internet (<code>INTERNET</code>, v1.1+):</strong> Used <strong>only</strong> if you explicitly configure your own BYO-AI provider and API key in Settings and tap &ldquo;Generate draft cards&rdquo;.</li>
+    </ul>
+
+    <h2>5. Optional BYO-AI (Bring Your Own AI)</h2>
+    <p>
+      If you configure your own third-party AI provider (such as OpenRouter, Google AI Studio, Groq, DeepSeek,
+      or OpenAI) in Settings:
+    </p>
+    <ul>
+      <li>Your API key is encrypted on-device using <strong>Android Keystore</strong> and can be deleted at any time.</li>
+      <li>Notes you submit for card drafting are sent <strong>directly from your device to your chosen provider</strong> under that provider&rsquo;s own privacy policy. OpenMoat Studio never sees your API key or your notes.</li>
+      <li>If you do not configure a key, BYO-AI remains hidden and Revision Tape makes zero network requests.</li>
+    </ul>
+
+    <h2>6. Children&rsquo;s Privacy</h2>
+    <p>
+      Revision Tape does not collect personal information from any user, including children under 13.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      For privacy questions, contact <strong>OpenMoat Studio</strong> at
+      <a href="mailto:openmoatstudio@gmail.com">openmoatstudio@gmail.com</a> or via the developer email listed on the
+      Google Play Store listing.
+    </p>
+
+    <footer>
+      <p>&copy; 2026 OpenMoat Studio &middot; New Delhi, India</p>
+    </footer>
+  </div>
+</body>
+</html>
